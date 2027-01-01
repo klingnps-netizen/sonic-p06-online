@@ -22,7 +22,7 @@ This is a mod. It does **not** include the game: everyone needs their own copy o
 | | |
 |---|---|
 | **PC** | Windows, able to run Sonic P-06 well |
-| **Game** | Sonic P-06 **version 1.45**, exactly. It's a free fan game; the creator, ChaosX, links it from his YouTube channel |
+| **Game** | Sonic P-06 **version 1.45**, exactly. It's a free fan game; the creator, ChaosX, links it from their YouTube channel |
 | **Steam** | Installed, open and signed in. Free, and each player needs **their own** account |
 | **This mod** | The **same version** for everyone |
 | **Controller** | Recommended. Keyboard works too |
